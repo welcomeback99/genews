@@ -1,0 +1,367 @@
+{
+  "title": "Genews \u2014 Daily Crypto Digest",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T08:33:43.345680+00:00",
+  "stories": [
+    {
+      "headline": "Zcash (ZEC) surges +20.87% in 24h",
+      "body": "Zcash trades at $871.22 after a +20.87% move over the last 24 hours, with $2.63B in 24h volume and a market cap of $14.86B (rank #10).",
+      "kind": "gainer",
+      "citations": [
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "price_change_percentage_24h",
+          "value": 20.87307
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "current_price",
+          "value": 871.22
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "total_volume",
+          "value": 2633224130
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "market_cap",
+          "value": 14859292213
+        }
+      ]
+    },
+    {
+      "headline": "NEAR Protocol (NEAR) surges +3.68% in 24h",
+      "body": "NEAR Protocol trades at $3.25 after a +3.68% move over the last 24 hours, with $1.88B in 24h volume and a market cap of $4.26B (rank #21).",
+      "kind": "gainer",
+      "citations": [
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "price_change_percentage_24h",
+          "value": 3.67697
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "current_price",
+          "value": 3.25
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "total_volume",
+          "value": 1875241704
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "market_cap",
+          "value": 4260625619
+        }
+      ]
+    },
+    {
+      "headline": "Hyperliquid (HYPE) surges +1.16% in 24h",
+      "body": "Hyperliquid trades at $61.85 after a +1.16% move over the last 24 hours, with $2.44B in 24h volume and a market cap of $14.70B (rank #11).",
+      "kind": "gainer",
+      "citations": [
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "price_change_percentage_24h",
+          "value": 1.15746
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "current_price",
+          "value": 61.85
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "total_volume",
+          "value": 2440459528
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "market_cap",
+          "value": 14696568753
+        }
+      ]
+    },
+    {
+      "headline": "MemeCore (M) slides -13.59% in 24h",
+      "body": "MemeCore trades at $0.627918 after a -13.59% move over the last 24 hours, with $6.25M in 24h volume and a market cap of $1.45B (rank #49).",
+      "kind": "loser",
+      "citations": [
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "price_change_percentage_24h",
+          "value": -13.59446
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "current_price",
+          "value": 0.627918
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "total_volume",
+          "value": 6252831
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "market_cap",
+          "value": 1447719886
+        }
+      ]
+    },
+    {
+      "headline": "Gram (prev. Toncoin) (GRAM) slides -10.62% in 24h",
+      "body": "Gram (prev. Toncoin) trades at $0.814101 after a -10.62% move over the last 24 hours, with $82.40M in 24h volume and a market cap of $2.36B (rank #33).",
+      "kind": "loser",
+      "citations": [
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "price_change_percentage_24h",
+          "value": -10.61764
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "current_price",
+          "value": 0.814101
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "total_volume",
+          "value": 82401115
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "market_cap",
+          "value": 2364311779
+        }
+      ]
+    },
+    {
+      "headline": "Bitcoin (BTC) slides -10.39% in 24h",
+      "body": "Bitcoin trades at $50,130.00 after a -10.39% move over the last 24 hours, with $116.67B in 24h volume and a market cap of $1.01T (rank #1).",
+      "kind": "loser",
+      "citations": [
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "price_change_percentage_24h",
+          "value": -10.38603
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "current_price",
+          "value": 50130
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "total_volume",
+          "value": 116667277387
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "market_cap",
+          "value": 1007832630095
+        }
+      ]
+    }
+  ],
+  "snapshot": {
+    "total_market_cap_usd": 1826586061810.2278,
+    "total_volume_usd": 215473571884.06525,
+    "market_cap_change_24h_pct": -9.576381715682135,
+    "btc_dominance_pct": 54.775470188434205,
+    "eth_dominance_pct": 10.207015096701143,
+    "active_cryptocurrencies": 21095,
+    "citations": [
+      {
+        "endpoint": "GET /global",
+        "field": "data.total_market_cap.usd",
+        "value": 1826586061810.2278
+      },
+      {
+        "endpoint": "GET /global",
+        "field": "data.market_cap_change_percentage_24h_usd",
+        "value": -9.576381715682135
+      }
+    ]
+  },
+  "trending": [
+    {
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "market_cap_rank": 1,
+      "price_usd": 50255.126130369106,
+      "citation": {
+        "endpoint": "GET /search/trending",
+        "field": "coins[].item",
+        "value": "bitcoin"
+      }
+    },
+    {
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "market_cap_rank": 10,
+      "price_usd": 875.4806419467047,
+      "citation": {
+        "endpoint": "GET /search/trending",
+        "field": "coins[].item",
+        "value": "zcash"
+      }
+    },
+    {
+      "name": "EVAA Protocol",
+      "symbol": "EVAA",
+      "market_cap_rank": 791,
+      "price_usd": 2.57444205668816,
+      "citation": {
+        "endpoint": "GET /search/trending",
+        "field": "coins[].item",
+        "value": "evaa-protocol"
+      }
+    },
+    {
+      "name": "Starknet",
+      "symbol": "STRK",
+      "market_cap_rank": 136,
+      "price_usd": 0.030450978291512873,
+      "citation": {
+        "endpoint": "GET /search/trending",
+        "field": "coins[].item",
+        "value": "starknet"
+      }
+    },
+    {
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "market_cap_rank": 21,
+      "price_usd": 3.2711593862698134,
+      "citation": {
+        "endpoint": "GET /search/trending",
+        "field": "coins[].item",
+        "value": "near"
+      }
+    },
+    {
+      "name": "Quantum Resistant Ledger",
+      "symbol": "QRL",
+      "market_cap_rank": 193,
+      "price_usd": 1.6861280760408017,
+      "citation": {
+        "endpoint": "GET /search/trending",
+        "field": "coins[].item",
+        "value": "quantum-resistant-ledger"
+      }
+    },
+    {
+      "name": "Algorand",
+      "symbol": "ALGO",
+      "market_cap_rank": 70,
+      "price_usd": 0.0982005892608832,
+      "citation": {
+        "endpoint": "GET /search/trending",
+        "field": "coins[].item",
+        "value": "algorand"
+      }
+    }
+  ],
+  "new_pools_wire": [
+    {
+      "name": "FP / SOL",
+      "address": "HpDfN7uAKMKaFtVe2B8gbExKimW3XPJLsAcQRPVsekqY",
+      "created_at": "2026-12-04T08:32:46Z",
+      "reserve_usd": "2287.70251348253",
+      "volume_24h_usd": "163.0848187216",
+      "citation": {
+        "endpoint": "GET /onchain/networks/solana/new_pools",
+        "field": "data[].attributes",
+        "value": "HpDfN7uAKMKaFtVe2B8gbExKimW3XPJLsAcQRPVsekqY"
+      }
+    },
+    {
+      "name": "CRYPTO / SOL",
+      "address": "5AWGBLizD6iSWHg1p5PrmqoNRX9ywHBEG2bWahoJCDVi",
+      "created_at": "2026-12-04T08:32:45Z",
+      "reserve_usd": "1479.7727",
+      "volume_24h_usd": "1.9714682405",
+      "citation": {
+        "endpoint": "GET /onchain/networks/solana/new_pools",
+        "field": "data[].attributes",
+        "value": "5AWGBLizD6iSWHg1p5PrmqoNRX9ywHBEG2bWahoJCDVi"
+      }
+    },
+    {
+      "name": "Suzy / SOL",
+      "address": "Gk4kzjNuoGHFuhfm1cphz5XSmJ6jSUADVTGFZF8mHDf7",
+      "created_at": "2026-12-04T08:32:44Z",
+      "reserve_usd": "2399.42293188331",
+      "volume_24h_usd": "701.9391578814",
+      "citation": {
+        "endpoint": "GET /onchain/networks/solana/new_pools",
+        "field": "data[].attributes",
+        "value": "Gk4kzjNuoGHFuhfm1cphz5XSmJ6jSUADVTGFZF8mHDf7"
+      }
+    },
+    {
+      "name": "STACKPAY / SOL",
+      "address": "97ePY9yU82AfL4xCDbGZiemzNCCsBMLHknGicC9UDo9g",
+      "created_at": "2026-12-04T08:32:43Z",
+      "reserve_usd": "1553.434",
+      "volume_24h_usd": "297.3430697526",
+      "citation": {
+        "endpoint": "GET /onchain/networks/solana/new_pools",
+        "field": "data[].attributes",
+        "value": "97ePY9yU82AfL4xCDbGZiemzNCCsBMLHknGicC9UDo9g"
+      }
+    },
+    {
+      "name": "$ROODAD / SOL",
+      "address": "HDWtDwLaghwvJpkvPEiHXzy9ztpm12rNxyrUCrZzwY78",
+      "created_at": "2026-12-04T08:32:40Z",
+      "reserve_usd": "1297.5279",
+      "volume_24h_usd": "21.8248002525",
+      "citation": {
+        "endpoint": "GET /onchain/networks/solana/new_pools",
+        "field": "data[].attributes",
+        "value": "HDWtDwLaghwvJpkvPEiHXzy9ztpm12rNxyrUCrZzwY78"
+      }
+    },
+    {
+      "name": "yellobag / SOL",
+      "address": "SQsY87tgLYp4scucuD55buotwpWASZi4XaBujycQVA7",
+      "created_at": "2026-12-04T08:32:38Z",
+      "reserve_usd": "2046.2596",
+      "volume_24h_usd": "1943.4025568755",
+      "citation": {
+        "endpoint": "GET /onchain/networks/solana/new_pools",
+        "field": "data[].attributes",
+        "value": "SQsY87tgLYp4scucuD55buotwpWASZi4XaBujycQVA7"
+      }
+    },
+    {
+      "name": "GNB / SOL",
+      "address": "J1uJU8x2z2sKtsb69MqmPTK2W32JVdojQcArCGQurpCg",
+      "created_at": "2026-12-04T08:32:35Z",
+      "reserve_usd": "965.3315",
+      "volume_24h_usd": "6.4649065693",
+      "citation": {
+        "endpoint": "GET /onchain/networks/solana/new_pools",
+        "field": "data[].attributes",
+        "value": "J1uJU8x2z2sKtsb69MqmPTK2W32JVdojQcArCGQurpCg"
+      }
+    },
+    {
+      "name": "SPOIS / Pois",
+      "address": "GnZ5TbCLJ1zaK8XKogyShDmrn8XmJk8TmRRc1cRnfMHL",
+      "created_at": "2026-12-04T08:32:34Z",
+      "reserve_usd": "1518.9144",
+      "volume_24h_usd": "283.5904398475",
+      "citation": {
+        "endpoint": "GET /onchain/networks/solana/new_pools",
+        "field": "data[].attributes",
+        "value": "GnZ5TbCLJ1zaK8XKogyShDmrn8XmJk8TmRRc1cRnfMHL"
+      }
+    }
+  ],
+  "attribution": "Data provided by CoinGecko (https://www.coingecko.com)."
+}

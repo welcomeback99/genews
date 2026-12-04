@@ -1,0 +1,213 @@
+{
+  "title": "Genews \u2014 Daily Crypto Digest",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T08:32:29.540911+00:00",
+  "stories": [
+    {
+      "headline": "Sample Moon (MOON) surges +38.50% in 24h",
+      "body": "Sample Moon trades at $0.420000 after a +38.50% move over the last 24 hours, with $12.00M in 24h volume and a market cap of $84.00M (rank #120).",
+      "kind": "gainer",
+      "citations": [
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "price_change_percentage_24h",
+          "value": 38.5
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "current_price",
+          "value": 0.42
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "total_volume",
+          "value": 12000000
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "market_cap",
+          "value": 84000000
+        }
+      ]
+    },
+    {
+      "headline": "Solana (SOL) surges +4.12% in 24h",
+      "body": "Solana trades at $66.55 after a +4.12% move over the last 24 hours, with $2.90B in 24h volume and a market cap of $36.00B (rank #6).",
+      "kind": "gainer",
+      "citations": [
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "price_change_percentage_24h",
+          "value": 4.12
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "current_price",
+          "value": 66.55
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "total_volume",
+          "value": 2900000000
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "market_cap",
+          "value": 36000000000
+        }
+      ]
+    },
+    {
+      "headline": "Sample Dump (DUMP) slides -44.20% in 24h",
+      "body": "Sample Dump trades at $0.030000 after a -44.20% move over the last 24 hours, with $4.00M in 24h volume and a market cap of $9.00M (rank #340).",
+      "kind": "loser",
+      "citations": [
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "price_change_percentage_24h",
+          "value": -44.2
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "current_price",
+          "value": 0.03
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "total_volume",
+          "value": 4000000
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "market_cap",
+          "value": 9000000
+        }
+      ]
+    },
+    {
+      "headline": "Bitcoin (BTC) slides -10.63% in 24h",
+      "body": "Bitcoin trades at $50,133.00 after a -10.63% move over the last 24 hours, with $116.63B in 24h volume and a market cap of $1.01T (rank #1).",
+      "kind": "loser",
+      "citations": [
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "price_change_percentage_24h",
+          "value": -10.63
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "current_price",
+          "value": 50133
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "total_volume",
+          "value": 116633983355
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "market_cap",
+          "value": 1008666065653
+        }
+      ]
+    },
+    {
+      "headline": "Ethereum (ETH) slides -2.55% in 24h",
+      "body": "Ethereum trades at $1,535.59 after a -2.55% move over the last 24 hours, with $32.78B in 24h volume and a market cap of $187.77B (rank #2).",
+      "kind": "loser",
+      "citations": [
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "price_change_percentage_24h",
+          "value": -2.55
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "current_price",
+          "value": 1535.59
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "total_volume",
+          "value": 32782141575
+        },
+        {
+          "endpoint": "GET /coins/markets",
+          "field": "market_cap",
+          "value": 187766682863
+        }
+      ]
+    }
+  ],
+  "snapshot": {
+    "total_market_cap_usd": 1826586061810.23,
+    "total_volume_usd": 210000000000,
+    "market_cap_change_24h_pct": -8.41,
+    "btc_dominance_pct": 55.2,
+    "eth_dominance_pct": 10.3,
+    "active_cryptocurrencies": 21095,
+    "citations": [
+      {
+        "endpoint": "GET /global",
+        "field": "data.total_market_cap.usd",
+        "value": 1826586061810.23
+      },
+      {
+        "endpoint": "GET /global",
+        "field": "data.market_cap_change_percentage_24h_usd",
+        "value": -8.41
+      }
+    ]
+  },
+  "trending": [
+    {
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "market_cap_rank": 1,
+      "price_usd": 50133,
+      "citation": {
+        "endpoint": "GET /search/trending",
+        "field": "coins[].item",
+        "value": "bitcoin"
+      }
+    },
+    {
+      "name": "Solana",
+      "symbol": "SOL",
+      "market_cap_rank": 6,
+      "price_usd": 66.55,
+      "citation": {
+        "endpoint": "GET /search/trending",
+        "field": "coins[].item",
+        "value": "solana"
+      }
+    }
+  ],
+  "new_pools_wire": [
+    {
+      "name": "SAMPLE / SOL",
+      "address": "SAMPLEPOOL1",
+      "created_at": "2026-12-04T08:00:00Z",
+      "reserve_usd": "12500.5",
+      "volume_24h_usd": "3200.0",
+      "citation": {
+        "endpoint": "GET /onchain/networks/solana/new_pools",
+        "field": "data[].attributes",
+        "value": "SAMPLEPOOL1"
+      }
+    },
+    {
+      "name": "NEWSY / SOL",
+      "address": "SAMPLEPOOL2",
+      "created_at": "2026-12-04T07:30:00Z",
+      "reserve_usd": "48000.0",
+      "volume_24h_usd": "9100.0",
+      "citation": {
+        "endpoint": "GET /onchain/networks/solana/new_pools",
+        "field": "data[].attributes",
+        "value": "SAMPLEPOOL2"
+      }
+    }
+  ],
+  "attribution": "Data provided by CoinGecko (https://www.coingecko.com)."
+}
